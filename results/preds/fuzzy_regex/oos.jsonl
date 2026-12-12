@@ -1,0 +1,100 @@
+{"id": "test-175", "pred": {"intent": null, "slots": {}}, "latency": [0.00020124399998167064, 0.00017550100000107705, 0.00021970299997065013]}
+{"id": "test-91", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "iheart", "artist": "some jungle"}}, "latency": [0.0003225580000503214, 0.00026421800004072793, 0.00026022499997679915]}
+{"id": "test-152", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "deep", "music_item": "track", "artist": "asleep"}}, "latency": [0.0002629379999916637, 0.0002142760000083399, 0.00025673900000811045]}
+{"id": "test-222", "pred": {"intent": null, "slots": {}}, "latency": [0.00031012700003429927, 0.0003209390000051826, 0.0003160130000310346]}
+{"id": "test-629", "pred": {"intent": null, "slots": {}}, "latency": [0.00010383199997932024, 9.567300003254786e-05, 9.500300001263895e-05]}
+{"id": "test-537", "pred": {"intent": null, "slots": {}}, "latency": [0.0003022970000188252, 0.00027308500000344793, 0.0002751100000182305]}
+{"id": "test-139", "pred": {"intent": null, "slots": {}}, "latency": [7.203200004823884e-05, 6.904899998971814e-05, 9.774500000503394e-05]}
+{"id": "test-353", "pred": {"intent": null, "slots": {}}, "latency": [0.00012667999999393942, 0.00012142000002768327, 0.00011997299998256494]}
+{"id": "test-478", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "deezer", "artist": "2001 sound", "music_item": "track"}}, "latency": [0.00029771000004075177, 0.00029893800001445925, 0.00028501299999561525]}
+{"id": "test-180", "pred": {"intent": null, "slots": {}}, "latency": [9.89639999602332e-05, 0.00013751699998465483, 0.00010813599999437429]}
+{"id": "test-525", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "zvooq", "artist": "some latin"}}, "latency": [0.00023742299998730232, 0.0002701290000004519, 0.0002423000000248976]}
+{"id": "test-110", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "spotify", "entity_name": "music"}}, "latency": [0.0001935299999900053, 0.00019118800003070646, 0.00021732699997301097]}
+{"id": "test-181", "pred": {"intent": null, "slots": {}}, "latency": [0.0001585339999792268, 0.00015190000004849935, 0.000151502999983677]}
+{"id": "test-198", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "google music", "entity_name": "a top 5 song from wally bastian"}}, "latency": [0.0005185109999956694, 0.0005090569999879335, 0.0005331130000172379]}
+{"id": "test-410", "pred": {"intent": "AddToPlaylist", "slots": {"playlist": "spotify sort by top", "artist": "geddy lee"}}, "latency": [0.00047786599998289603, 0.00033882899998616267, 0.00039027899998700377]}
+{"id": "test-267", "pred": {"intent": null, "slots": {}}, "latency": [0.00014986000002181754, 0.00014453099998945618, 0.00014406599996164005]}
+{"id": "test-552", "pred": {"intent": "GetWeather", "slots": {"condition_temperature": "mila", "city": "deezer"}}, "latency": [0.001417857000035383, 0.0011961629999746037, 0.0012087670000369144]}
+{"id": "test-284", "pred": {"intent": null, "slots": {}}, "latency": [0.0001913080000122136, 0.00019923199999993813, 0.00018163099997536847]}
+{"id": "test-369", "pred": {"intent": null, "slots": {}}, "latency": [0.00020301099999642247, 0.00019945000002508095, 0.00019867899999326255]}
+{"id": "test-488", "pred": {"intent": null, "slots": {}}, "latency": [0.00014711500000430533, 0.0011415600000077575, 0.00016224399996644934]}
+{"id": "test-633", "pred": {"intent": null, "slots": {}}, "latency": [9.675899997318993e-05, 0.00012651399998730994, 9.8961999981384e-05]}
+{"id": "test-313", "pred": {"intent": null, "slots": {}}, "latency": [0.00022040800001832395, 0.00023345100004235064, 0.00020103899998957786]}
+{"id": "test-74", "pred": {"intent": null, "slots": {}}, "latency": [0.00023187099998267513, 0.00022421400001348957, 0.0005990199999814649]}
+{"id": "test-675", "pred": {"intent": null, "slots": {}}, "latency": [0.0002049170000191225, 0.00019857500001307926, 0.0002963210000075378]}
+{"id": "test-693", "pred": {"intent": null, "slots": {}}, "latency": [0.00010528199999271237, 9.747799998649498e-05, 9.660900002472772e-05]}
+{"id": "test-310", "pred": {"intent": null, "slots": {}}, "latency": [0.0001972199999613622, 0.000195035000047028, 0.0001942330000019865]}
+{"id": "test-190", "pred": {"intent": null, "slots": {}}, "latency": [0.0001568430000133958, 0.00014464800000268951, 0.0001792879999698016]}
+{"id": "test-404", "pred": {"intent": null, "slots": {}}, "latency": [0.0002740679999533313, 0.00028989500003717694, 0.0002693069999963882]}
+{"id": "test-77", "pred": {"intent": null, "slots": {}}, "latency": [0.00012124399995627755, 0.00011848200000486031, 0.00011863299999959054]}
+{"id": "test-433", "pred": {"intent": null, "slots": {}}, "latency": [0.0003358249999791951, 0.00034722100002682055, 0.0003493189999517199]}
+{"id": "test-640", "pred": {"intent": null, "slots": {}}, "latency": [0.00012272399999346817, 0.00014192300000104296, 0.0001270629999794437]}
+{"id": "test-606", "pred": {"intent": null, "slots": {}}, "latency": [0.0001696799999990617, 0.0001671179999789274, 0.00017194299999800933]}
+{"id": "test-641", "pred": {"intent": "BookRestaurant", "slots": {"party_size_number": "6", "restaurant_name": "album 0 out of 6 stars"}}, "latency": [0.001519685000005211, 0.0010362049999912415, 0.0011236170000188395]}
+{"id": "test-92", "pred": {"intent": "BookRestaurant", "slots": {"restaurant_type": "point", "restaurant_name": "current textbook"}}, "latency": [0.0006949820000272666, 0.0006424660000448057, 0.0005382590000522214]}
+{"id": "test-664", "pred": {"intent": null, "slots": {}}, "latency": [0.00017979799997647206, 0.00017501999997193707, 0.0001684959999579405]}
+{"id": "test-257", "pred": {"intent": null, "slots": {}}, "latency": [0.00034926699999004995, 0.0003469260000201757, 0.00034177499998122585]}
+{"id": "test-123", "pred": {"intent": "GetWeather", "slots": {"condition_temperature": "old", "city": "6"}}, "latency": [0.0012644579999800953, 0.001969508999991376, 0.0010186000000089734]}
+{"id": "test-624", "pred": {"intent": null, "slots": {}}, "latency": [0.00012917800000877833, 0.00012096999995492297, 0.000119428000004973]}
+{"id": "test-509", "pred": {"intent": null, "slots": {}}, "latency": [0.00024415600000793347, 0.0002751549999970848, 0.00024825999997801773]}
+{"id": "test-367", "pred": {"intent": null, "slots": {}}, "latency": [0.0003639399999997295, 0.0003739349999705155, 0.000344716000029166]}
+{"id": "test-381", "pred": {"intent": null, "slots": {}}, "latency": [0.00012152199997217394, 0.00011986099997329802, 0.00011902199997848584]}
+{"id": "test-248", "pred": {"intent": null, "slots": {}}, "latency": [0.00020051599994985736, 0.00022311699996180323, 0.00020048499999347769]}
+{"id": "test-489", "pred": {"intent": null, "slots": {}}, "latency": [0.00014602799996055182, 0.0001429179999945518, 0.00014241600001696497]}
+{"id": "test-286", "pred": {"intent": null, "slots": {}}, "latency": [0.00014624900001081187, 0.00025318199999446733, 0.00017174499998873216]}
+{"id": "test-297", "pred": {"intent": null, "slots": {}}, "latency": [0.00022817699999677643, 0.0002221539999709421, 0.00025884100000439503]}
+{"id": "test-554", "pred": {"intent": null, "slots": {}}, "latency": [0.0001745310000274003, 0.004247139999961291, 0.00018951099997366327]}
+{"id": "test-309", "pred": {"intent": null, "slots": {}}, "latency": [0.0001573789999724795, 0.00018718100000114646, 0.00014876900002036564]}
+{"id": "test-288", "pred": {"intent": null, "slots": {}}, "latency": [0.00014650399998572539, 0.0001428519999535638, 0.00014198900004203097]}
+{"id": "test-686", "pred": {"intent": null, "slots": {}}, "latency": [0.00019985199998018288, 0.00022901400001273942, 0.00020722099998238264]}
+{"id": "test-601", "pred": {"intent": null, "slots": {}}, "latency": [0.00022796100000732622, 0.000218947999996999, 0.0002410759999520451]}
+{"id": "test-527", "pred": {"intent": "GetWeather", "slots": {"condition_description": "fleet"}}, "latency": [0.0007355410000400298, 0.0005988020000131655, 0.0006844540000088273]}
+{"id": "test-385", "pred": {"intent": null, "slots": {}}, "latency": [0.00022627599997804282, 0.00022003199995879186, 0.00022376199996188006]}
+{"id": "test-14", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "heroes"}}, "latency": [0.0014572019999832264, 0.0014681389999964267, 0.0013455050000175106]}
+{"id": "test-11", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find", "city": "america"}}, "latency": [0.0013781529999619124, 0.005392988000039622, 0.0013995850000014798]}
+{"id": "test-207", "pred": {"intent": null, "slots": {}}, "latency": [0.0001152809999780402, 9.71369999547278e-05, 9.617000000616827e-05]}
+{"id": "test-564", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find"}}, "latency": [0.0006980739999562502, 0.00066297000000759, 0.0007353240000043115]}
+{"id": "test-113", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "state": "me", "city": "television"}}, "latency": [0.0009156070000244654, 0.0009791909999989912, 0.0008999460000040926]}
+{"id": "test-597", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "photograph of my wonderful day"}}, "latency": [0.001012724000020171, 0.0009848950000446166, 0.0031164270000090255]}
+{"id": "test-339", "pred": {"intent": "BookRestaurant", "slots": {}}, "latency": [0.0011774870000067494, 0.001140955000039412, 0.0009649899999999434]}
+{"id": "test-218", "pred": {"intent": "BookRestaurant", "slots": {}}, "latency": [0.004589531999954488, 0.0005985110000210625, 0.000548481000009815]}
+{"id": "test-325", "pred": {"intent": null, "slots": {}}, "latency": [0.0002373159999820018, 0.00021605599999929836, 0.00020335800002158066]}
+{"id": "test-625", "pred": {"intent": null, "slots": {}}, "latency": [0.0001232600000093953, 0.00011959699997987627, 0.00011985100002220861]}
+{"id": "test-532", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show"}}, "latency": [0.0008972009999865804, 0.000703504000000521, 0.0007369340000309421]}
+{"id": "test-221", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find"}}, "latency": [0.000362146999975721, 0.0003470259999858172, 0.0003920480000374482]}
+{"id": "test-135", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "chaos"}}, "latency": [0.000820158999999876, 0.000691241000026821, 0.0007682710000267434]}
+{"id": "test-428", "pred": {"intent": null, "slots": {}}, "latency": [0.00025744699996721465, 0.00027746099999603757, 0.0010773820000054002]}
+{"id": "test-484", "pred": {"intent": null, "slots": {}}, "latency": [0.00013065200005257793, 0.00012220499996828948, 0.00012126799998668503]}
+{"id": "test-477", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find", "city": "human league"}}, "latency": [0.005989859000010256, 0.001695934999986548, 0.0015455549999501272]}
+{"id": "test-63", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find", "city": "redemption saga"}}, "latency": [0.0008106399999974201, 0.0006542099999933271, 0.0006831790000205729]}
+{"id": "test-541", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find"}}, "latency": [0.00043237099998805206, 0.00041650800000070376, 0.00045148600003130923]}
+{"id": "test-546", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "song a discord electric"}}, "latency": [0.001956399999983205, 0.0018534370000224953, 0.004164724000020215]}
+{"id": "test-85", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find"}}, "latency": [0.0003832200000033481, 0.00038481899997577784, 0.0011068470000168418]}
+{"id": "test-474", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "winter"}}, "latency": [0.0016008690000148817, 0.0013511740000353711, 0.0012839520000511584]}
+{"id": "test-648", "pred": {"intent": null, "slots": {}}, "latency": [0.00020352600000705934, 0.00019300999997540202, 0.00027365500000087195]}
+{"id": "test-618", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find"}}, "latency": [0.002546338999991349, 0.0003671579999604546, 0.0004083690000129536]}
+{"id": "test-358", "pred": {"intent": null, "slots": {}}, "latency": [0.0004258690000256138, 0.0003686669999751757, 0.0003130130000386089]}
+{"id": "test-355", "pred": {"intent": null, "slots": {}}, "latency": [0.00029964999998810526, 0.00025501799996163754, 0.0002505340000311662]}
+{"id": "test-102", "pred": {"intent": null, "slots": {}}, "latency": [0.00021760499998890737, 0.0002175050000232659, 0.00018417600000475431]}
+{"id": "test-230", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "nearest movie theatre"}}, "latency": [0.005715921999978946, 0.0021477949999848533, 0.001810508000005484]}
+{"id": "test-502", "pred": {"intent": "GetWeather", "slots": {"timeRange": "09:44 am", "condition_description": "find", "spatial_relation": "nearby", "city": "animated movies nearby"}}, "latency": [0.002124862000016492, 0.0017769110000358523, 0.0016964729999813244]}
+{"id": "test-390", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find", "city": "heaven"}}, "latency": [0.0028181210000184365, 0.0015607619999968847, 0.006308813000032387]}
+{"id": "test-536", "pred": {"intent": null, "slots": {}}, "latency": [0.0005269940000403039, 0.0006084030000010898, 0.00039256000002296787]}
+{"id": "test-407", "pred": {"intent": null, "slots": {}}, "latency": [0.0002381900000045789, 0.00022449700003335238, 0.0016486499999928128]}
+{"id": "test-408", "pred": {"intent": "GetWeather", "slots": {"condition_description": "sunshine", "city": "secret"}}, "latency": [0.0021661069999936444, 0.0014216499999974985, 0.001257099999975253]}
+{"id": "test-521", "pred": {"intent": null, "slots": {}}, "latency": [0.00021644200000991987, 0.00016828600001872474, 0.00016893800000161718]}
+{"id": "test-672", "pred": {"intent": null, "slots": {}}, "latency": [0.0003510350000510698, 0.0003493219999768371, 0.0004915800000162562]}
+{"id": "test-338", "pred": {"intent": null, "slots": {}}, "latency": [0.0004658670000026177, 0.0003932060000124693, 0.0004533489999971607]}
+{"id": "test-443", "pred": {"intent": null, "slots": {}}, "latency": [0.000604581999994025, 0.0005834579999941525, 0.0003266049999979259]}
+{"id": "test-285", "pred": {"intent": null, "slots": {}}, "latency": [0.0002364960000136307, 0.00028557800004591627, 0.00025578700001460675]}
+{"id": "test-37", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show"}}, "latency": [0.004420716999959495, 0.0005486649999966176, 0.0005316929999708009]}
+{"id": "test-496", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "my movie house"}}, "latency": [0.0019269160000021657, 0.006814765999990868, 0.002182429000015418]}
+{"id": "test-591", "pred": {"intent": "GetWeather", "slots": {"condition_description": "find", "geographic_poi": "needle park"}}, "latency": [0.0013063019999890457, 0.0007946179999862579, 0.000726564000046892]}
+{"id": "test-543", "pred": {"intent": null, "slots": {}}, "latency": [0.00030105000001867666, 0.0003100680000329703, 0.00022994399995468484]}
+{"id": "test-26", "pred": {"intent": "GetWeather", "slots": {"timeRange": "in one hour", "condition_description": "find", "city": "hearts"}}, "latency": [0.0013104619999921852, 0.0010571720000029927, 0.0011021529999766244]}
+{"id": "test-301", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show"}}, "latency": [0.00022646399997938715, 0.00016386400000101276, 0.00015163099999426777]}
+{"id": "test-444", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show", "city": "neighborhood"}}, "latency": [0.00209728200002246, 0.001144292000049063, 0.0010053599999650942]}
+{"id": "test-506", "pred": {"intent": null, "slots": {}}, "latency": [0.00015644400002656766, 0.00014994299999671057, 0.0002457080000226597]}
+{"id": "test-558", "pred": {"intent": null, "slots": {}}, "latency": [0.00016058899996096443, 0.0001996799999801624, 0.0001573809999513287]}
+{"id": "test-544", "pred": {"intent": null, "slots": {}}, "latency": [0.00022391900000684473, 0.00022374900004251685, 0.00023918300001923853]}
+{"id": "test-23", "pred": {"intent": "GetWeather", "slots": {"condition_description": "show"}}, "latency": [0.00032764599995971366, 0.000240055000006123, 0.00022875199999816687]}
