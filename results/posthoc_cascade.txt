@@ -1,0 +1,2 @@
+llm_qwen3b_5shot_constrained clean F1 84.6  pert F1 69.3  pert intent 90.0  OOS rej 80  mean ms (pert) 1046  escalated 11%
+llm_qwen7b_5shot_constrained clean F1 85.7  pert F1 72.0  pert intent 90.0  OOS rej 90  mean ms (pert) 2148  escalated 11%

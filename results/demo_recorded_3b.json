@@ -1,0 +1,400 @@
+{
+ "what's the weather in ottawa tomorrow": [
+  [
+   "strict_regex",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "timeRange": "tomorrow",
+     "city": "ottawa"
+    }
+   },
+   2.665800000002605
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "timeRange": "tomorrow",
+     "city": "ottawa"
+    }
+   },
+   7.808003000008057
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "city": "ottawa",
+     "timeRange": "tomorrow"
+    }
+   },
+   5085.880592999999
+  ],
+  [
+   "cascade (regex accepted)",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "timeRange": "tomorrow",
+     "city": "ottawa"
+    }
+   },
+   2.665800000002605
+  ]
+ ],
+ "whats the wether in ottawa tmrw": [
+  [
+   "strict_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.0600830000081487
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "city": "ottawa tmrw"
+    }
+   },
+   5.121215000002621
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "city": "ottawa",
+     "timeRange": "tmrw"
+    }
+   },
+   5388.564529999996
+  ],
+  [
+   "cascade (regex -> qwen3b)",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "city": "ottawa",
+     "timeRange": "tmrw"
+    }
+   },
+   5388.6246130000045
+  ]
+ ],
+ "what's the outlook 4 boston 2nite": [
+  [
+   "strict_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.055418000002305234
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.19351999999628333
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "city": "boston",
+     "timeRange": "2nite",
+     "condition_temperature": "",
+     "condition_description": ""
+    }
+   },
+   7179.404156000004
+  ],
+  [
+   "cascade (regex -> qwen3b)",
+   {
+    "intent": "GetWeather",
+    "slots": {
+     "city": "boston",
+     "timeRange": "2nite",
+     "condition_temperature": "",
+     "condition_description": ""
+    }
+   },
+   7179.459574000007
+  ]
+ ],
+ "book a table for 4 at a pizzeria in boston tonight": [
+  [
+   "strict_regex",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "timeRange": "tonight",
+     "party_size_number": "4",
+     "restaurant_type": "pizzeria",
+     "city": "boston"
+    }
+   },
+   0.8986760000055938
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "timeRange": "tonight",
+     "party_size_number": "4",
+     "restaurant_type": "pizzeria",
+     "city": "boston"
+    }
+   },
+   1.5055949999975837
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "party_size_number": "4",
+     "restaurant_type": "pizzeria",
+     "timeRange": "tonight",
+     "city": "boston"
+    }
+   },
+   8839.551012000002
+  ],
+  [
+   "cascade (regex accepted)",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "timeRange": "tonight",
+     "party_size_number": "4",
+     "restaurant_type": "pizzeria",
+     "city": "boston"
+    }
+   },
+   0.8986760000055938
+  ]
+ ],
+ "can u reserve a spot 4 2 ppl at a pizzeria tmrw": [
+  [
+   "strict_regex",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "restaurant_type": "pizzeria"
+    }
+   },
+   0.3037440000071001
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "restaurant_type": "pizzeria"
+    }
+   },
+   1.3339509999923393
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "party_size_number": "4",
+     "timeRange": "tmrw",
+     "restaurant_type": "pizzeria"
+    }
+   },
+   7455.935331000006
+  ],
+  [
+   "cascade (regex accepted)",
+   {
+    "intent": "BookRestaurant",
+    "slots": {
+     "restaurant_type": "pizzeria"
+    }
+   },
+   0.3037440000071001
+  ]
+ ],
+ "add welcome to the cruel world to my reggae classics playlist": [
+  [
+   "strict_regex",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "playlist_owner": "my",
+     "playlist": "reggae classics",
+     "entity_name": "welcome to the cruel world"
+    }
+   },
+   3.6887790000008636
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "playlist_owner": "my",
+     "playlist": "reggae classics",
+     "entity_name": "welcome to the cruel world"
+    }
+   },
+   3.0342550000028723
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "entity_name": "welcome to the cruel world",
+     "playlist_owner": "my",
+     "playlist": "reggae classics"
+    }
+   },
+   7501.208206000001
+  ],
+  [
+   "cascade (regex accepted)",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "playlist_owner": "my",
+     "playlist": "reggae classics",
+     "entity_name": "welcome to the cruel world"
+    }
+   },
+   3.6887790000008636
+  ]
+ ],
+ "include this song in my gym mix": [
+  [
+   "strict_regex",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "playlist_owner": "my",
+     "playlist": "gym mix",
+     "music_item": "song"
+    }
+   },
+   0.643620000005285
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "playlist_owner": "my",
+     "playlist": "gym mix",
+     "music_item": "song"
+    }
+   },
+   0.31828100000552695
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "entity_name": "song",
+     "playlist_owner": "my",
+     "playlist": "gym mix"
+    }
+   },
+   6531.89434699999
+  ],
+  [
+   "cascade (regex accepted)",
+   {
+    "intent": "AddToPlaylist",
+    "slots": {
+     "playlist_owner": "my",
+     "playlist": "gym mix",
+     "music_item": "song"
+    }
+   },
+   0.643620000005285
+  ]
+ ],
+ "rate this novel 4 stars": [
+  [
+   "strict_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.056094999990818906
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.21151600000735016
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   2404.0133430000024
+  ],
+  [
+   "cascade (regex -> qwen3b)",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   2404.069437999993
+  ]
+ ],
+ "play some jazz music": [
+  [
+   "strict_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.05593000000203574
+  ],
+  [
+   "fuzzy_regex",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   0.1627599999949325
+  ],
+  [
+   "llm_qwen3b_5shot_constrained",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   2263.677525999981
+  ],
+  [
+   "cascade (regex -> qwen3b)",
+   {
+    "intent": null,
+    "slots": {}
+   },
+   2263.7334559999827
+  ]
+ ]
+}
